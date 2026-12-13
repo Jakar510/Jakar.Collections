@@ -6,7 +6,7 @@
   <ItemGroup>
     <PackageVersion Include="CommunityToolkit.Diagnostics" Version="8.4.2" />
     <PackageVersion Include="Jakar.Core" Version="11.1.0" />
-    <PackageVersion Include="Jakar.Logging" Version="11.1.0" />
+    <PackageVersion Include="Jakar.Logging" Version="11.1.1" />
     <PackageVersion Include="JetBrains.Annotations" Version="2026.2.0" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageVersion Include="Nito.Collections.Deque" Version="1.2.1" />
