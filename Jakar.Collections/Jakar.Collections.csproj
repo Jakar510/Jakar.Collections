@@ -1,19 +1,19 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
-		<TargetFramework>net10.0</TargetFramework>
+		<TargetFramework>net11.0</TargetFramework>
 		<LangVersion>latest</LangVersion>
 		<Nullable>enable</Nullable>
 		<ImplicitUsings>disable</ImplicitUsings>
 		<!-- Types stay in the Jakar.Extensions namespace, as every package split out of Jakar.Extensions does (MigrationPlan.md). -->
 		<RootNamespace>Jakar.Extensions</RootNamespace>
 		<AssemblyName>Jakar.Collections</AssemblyName>
-		<Version>10.1.0</Version>
+		<Version>11.1.0</Version>
 		<Title>Jakar.Collections</Title>
 		<PackageId>Jakar.Collections</PackageId>
 		<Authors>Tyler Stegmaier</Authors>
 		<Description>Observable, concurrent and pooled collections: ObservableCollection, ConcurrentObservableCollection, ObservableDictionary, ObservableHashSet, ArrayBuffer, PooledArray and the buffer types.</Description>
 		<PackageTags>collections observable concurrent buffers pooled</PackageTags>
-		<PackageReleaseNotes>10.1.0: initial release.</PackageReleaseNotes>
+		<PackageReleaseNotes>11.1.0: targets .NET 11 (use 10.1.0 on .NET 10). 10.1.0: initial release.</PackageReleaseNotes>
 		<PackageIcon>icon.png</PackageIcon>
 		<PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
 		<PackageReadmeFile>README.md</PackageReadmeFile>
